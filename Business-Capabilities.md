@@ -1,0 +1,1 @@
+Einordnung von Wertschöpfung und Entwicklungsgrad von Business Capabilites: [Wardley-Maps](https://de.slideshare.net/swardley/an-introduction-to-wardley-maps)
