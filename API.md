@@ -1,0 +1,1 @@
+To test REST clients, the following public API can be fun: [Star Wars API](https://swapi.co/)
