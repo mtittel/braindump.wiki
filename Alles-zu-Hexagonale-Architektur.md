@@ -1,0 +1,1 @@
+[Einführung auf YouTube](https://www.youtube.com/watch?v=81_JrwlQi4A#:~:text=Die%20hexagonale%20Architektur%20ist%20eine,aus%20Controllern%2C%20Services%20und%20Repositories.&text=Gewachsen%20aus%20der%20klassischen%203,sehr%20oft%20in%20Microservices%20eingesetzt.)
